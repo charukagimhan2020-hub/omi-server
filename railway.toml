@@ -1,6 +1,5 @@
 [build]
-builder = "nixpacks"
+builder = "NIXPACKS"
 
 [deploy]
-startCommand = "node server.js"
-restartPolicyType = "on_failure"
+startCommand = "npm start"
